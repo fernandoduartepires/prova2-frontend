@@ -1,0 +1,23 @@
+<button (click)="irParaNovo()">Novo Aluno</button>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Nome</th>
+      <th>Sexo</th>
+      <th>Data de Nascimento</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let aluno of alunos">
+      <td>{{ aluno.nome }}</td>
+      <td>{{ aluno.sexo }}</td>
+      <td>{{ aluno.dt_nasc }}</td>
+      <td>
+        <button (click)="irParaEditar(aluno.idaluno)">Editar</button>
+        <button (click)="deletar(aluno.idaluno)">Excluir</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
